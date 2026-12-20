@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 504" role="img" aria-label="Обратная сторона карты ONETAP">
+  <rect width="800" height="504" fill="#101010"/>
+  <rect x="9" y="9" width="782" height="486" rx="24" fill="none" stroke="#333"/>
+  <g transform="translate(196 210) scale(2.65)" fill="none" stroke="#f4f4f4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="1.5" y="4.5" width="20" height="13" rx="6.5"/>
+    <path d="M30 18V4l19 14V4 M59 4H77 M59 4v14h18 M59 11h15 M83 4h18 M92 4v14 M105 18l9-14 9 14 M133 18V4h13c7 0 7 8 0 8h-13"/>
+  </g>
+  <text x="400" y="320" text-anchor="middle" fill="#a0a0a0" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">БОЛЬШЕ, ЧЕМ ПРОСТО КОНТАКТ</text>
+</svg>
